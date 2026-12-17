@@ -1,27 +1,67 @@
-<!DOCTYPE html><html lang="en" data-theme="light"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Lyric Finder | Find a song from any line you remember</title><meta name="description" content="Type any part of a song’s lyrics, long or short, and find the song."><link rel="stylesheet" href="css/style.css"></head><body>
-<a class="skip" href="#main">Skip to content</a>
-<header class="site-header"><div class="wrap bar">
-<a class="brand" href="index.html">Lyric Finder</a>
-<button class="theme-btn" id="themeBtn" type="button" aria-label="Switch between light and dark theme">◐</button>
-<button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="nav" aria-label="Open menu">☰</button>
-<nav id="nav" aria-label="Main"><ul>
-<li><a href="index.html" aria-current="page">Search</a></li>
-<li><a href="about.html">How it works</a></li>
-</ul></nav></div></header>
-<main id="main" class="wrap">
-<div class="hero">
-<div><h1>Stuck on a line? Find the song.</h1>
-<p>Type any part of the lyrics, a few words or a whole verse. Lyric Finder searches for the song and puts the best match first.</p>
-<form id="searchForm" class="label-box" novalidate>
-<label for="lyrics">The lyrics you remember</label>
-<div class="row"><textarea id="lyrics" name="lyrics" rows="2" autocomplete="off"></textarea><button class="btn" id="go" type="submit">Find song</button></div>
-<p class="hint">Misheard words are fine. Fewer, clearer words often work best.</p>
-</form></div>
-<img src="images/tape.svg" width="320" height="200" alt="A cassette tape with a handwritten label reading that one chorus">
-</div>
-<section aria-labelledby="rh"><h2 id="rh">Results</h2>
-<p id="status" role="status" aria-live="polite"></p>
-<ol id="results" class="results"></ol>
-<div class="recent" id="recent" hidden><strong>Recent searches:</strong><span id="recentList" style="display:contents"></span><button class="link-btn" id="clearRecent" type="button">Clear</button></div>
-</section></main>
-<footer><div class="wrap"><p>© <span id="year">2026</span> Lyric Finder. Song data from Genius. Lyrics stay on Genius.</p></div></footer><script src="js/script.js"></script></body></html>
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lyric Finder | Find a song from any line you remember</title>
+  <meta name="description" content="Type any part of a song's lyrics and find the track.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="brand" href="index.html">Lyric Finder</a>
+      <button class="theme-btn" id="themeBtn" type="button" aria-label="Switch theme">◐</button>
+      <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="nav" aria-label="Open menu">☰</button>
+      <nav id="nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html" aria-current="page">Search</a></li>
+          <li><a href="about.html">How it works</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <div class="hero">
+      <div>
+        <h1>Stuck on a line? Find the song.</h1>
+        <p>Type whatever words you remember—a short phrase or a whole verse—and I'll pull up the closest matches.</p>
+
+        <form id="searchForm" class="label-box" novalidate>
+          <label for="lyrics">Lyrics you remember</label>
+          <div class="row">
+            <textarea id="lyrics" name="lyrics" rows="2" autocomplete="off"></textarea>
+            <button class="btn" id="go" type="submit">Find song</button>
+          </div>
+          <p class="hint">Don't worry if you misheard a word. Shorter, clearer lines usually work best.</p>
+        </form>
+      </div>
+
+      <img src="images/tape.svg" width="320" height="200" alt="A cassette tape labeled 'that one chorus'">
+    </div>
+
+    <section aria-labelledby="rh">
+      <h2 id="rh">Results</h2>
+      <p id="status" role="status" aria-live="polite"></p>
+      <ol id="results" class="results"></ol>
+
+      <div class="recent" id="recent" hidden>
+        <strong>Recent searches:</strong>
+        <span id="recentList" style="display:contents"></span>
+        <button class="link-btn" id="clearRecent" type="button">Clear</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p>© <span id="year">2026</span> Lyric Finder. Data from Genius.</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
